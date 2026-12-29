@@ -15,6 +15,8 @@
 
 I'm Kartik, a Computer Science student at ABES Engineering College. I practice **DSA in C++** and like building useful projects across **Linux, web apps, and Android**—from a custom Fedora setup to college utilities and interactive simulators.
 
+---
+
 ### Projects
 
 | # | Project | What it does | Stack |
