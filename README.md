@@ -15,12 +15,6 @@
 
 I'm Kartik, a Computer Science student at ABES Engineering College. I practice **DSA in C++** and like building useful projects across **Linux, web apps, and Android**—from a custom Fedora setup to college utilities and interactive simulators.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
-  <img alt="2026 GitHub contribution heatmap and language breakdown" src="./assets/activity-dark.svg" width="100%">
-</picture>
-
 ### Projects
 
 | # | Project | What it does | Stack |
