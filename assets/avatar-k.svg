@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 280 280" role="img" aria-label="K. monogram avatar for Kartik Rathore">
+  <defs>
+    <pattern id="avatar-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#f0f6fc" fill-opacity="0.10"/>
+    </pattern>
+    <radialGradient id="avatar-glow" cx="72%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#e5484d" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#1f2937" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="280" fill="#0b0e14"/>
+  <rect width="280" height="280" fill="url(#avatar-dots)"/>
+  <rect width="280" height="280" fill="url(#avatar-glow)"/>
+  <circle cx="140" cy="140" r="118" fill="none" stroke="#f0f6fc" stroke-opacity="0.09" stroke-width="1"/>
+  <circle cx="140" cy="140" r="108" fill="none" stroke="#f0f6fc" stroke-opacity="0.05" stroke-width="1" stroke-dasharray="2 6"/>
+  <line x1="140" y1="16" x2="140" y2="28" stroke="#f0f6fc" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="140" y1="252" x2="140" y2="264" stroke="#f0f6fc" stroke-opacity="0.28" stroke-width="1.5"/>
+  <g fill="#f0f6fc">
+    <rect x="86" y="78" width="22" height="124" rx="2"/>
+    <polygon points="108,139 166,78 193,78 131,142"/>
+    <polygon points="118,132 197,202 169,202 108,145"/>
+  </g>
+  <circle cx="204" cy="191" r="11" fill="#e5484d"/>
+</svg>
